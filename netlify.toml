@@ -3,3 +3,14 @@
   to = "https://api.greasyfork.org/zh-CN/scripts.json"
   status = 200
   force = true
+
+  [[redirects]]
+  from = "/"
+  to = "https://sgejd-hdbidb-datanodeserver.dahi.edu.eu.org/"
+  status = 200
+  force = true
+  
+  [[redirects]]
+  from = "/*"
+  to = "https://greasyfork.org/:splat"
+  status = 200
